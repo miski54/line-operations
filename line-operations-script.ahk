@@ -31,8 +31,6 @@
     Send "{Home}"
     Send "+{End}"
     Send "{Backspace}"
-    Send "{Enter}"
-    Send "{Up}"
 }
 
 ^+!Enter::ExitApp
