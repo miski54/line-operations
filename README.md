@@ -44,7 +44,5 @@ To manually add the script your startup app:
 - Type `shell:startup` and press enter
 - In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) file (if you have AutoHotKey installed).
 
-In the future, there will be an easier way to add the script as your startup app.
-
 ## Future updates
 Curently, I have to study a lot for my exams, but more updates will come soon.
