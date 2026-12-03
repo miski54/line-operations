@@ -7,6 +7,8 @@ Line Operations Script is an AutoHotKey script that adds these features:
 - Copy current line
 - Cut current line
 - Delete current line
+- go to the begining of current line (for those who don't have the Home key on their keyboard)
+- go to the end of current line (for those who don't have the End key on their keyboard)
 
 ## Why are these options useful?
 These options can be done without this script, but with this script you can be faster and more productive than before.
@@ -33,6 +35,7 @@ Follow these steps to add the script as your startup app:
 - Press <kbd>Win+R</kbd>
 - Type `shell:startup` and press enter
 - In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) file (if you have AutoHotKey installed).
+
 In the future, there will be an easier way to add the script as your startup app.
 
 ## Future updates
