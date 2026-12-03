@@ -1,4 +1,5 @@
 # Line Operations Script
+
 ## About
 Line Operations Script is an AutoHotKey script that adds these features:
 - Add a new blank line below the current line
@@ -6,10 +7,13 @@ Line Operations Script is an AutoHotKey script that adds these features:
 - Copy current line
 - Cut current line
 - Delete current line
+
 ## Why are these options useful?
 These options can be done without this script, but with this script you can be faster and more productive than before.
+
 ## Example of being faster and more productive
 To add a new blank like below the current line normaly, you would have to press the <kbd>End</kbd> and <kbd>Enter</kbd> keys, but with this script, you only have to press <kbd>CTRL+Enter</kbd>, which is way faster than the normal way.
+
 ## All key combinations
 These are all the key combinations built into the program:
 - <kbd>CTRL+Enter</kbd> to add a new blank line below the current line
@@ -17,14 +21,19 @@ These are all the key combinations built into the program:
 - <kbd>ALT+-</kbd> to copy current line
 - <kbd>ALT+.</kbd> to cut current line
 - <kbd>ALT+,</kbd> to delete current line
+- <kbd>CTRL+ALT+H</kbd> to go to the begining of current line (press the Home key)
+- <kbd>CTRL+ALT+A</kbd> to go to the end of current line (press the End key)
+
 ## Change the key combinations
 Curently, there is no other way to change the combination than changing them in the [line-operations-script.ahk](line-operations-script.ahk) file and rebuilding (reconverting) the exe in AutoHotKey Dash program.
 In the future, there will be a way to change the keys more esaily.
+
 ## Add the Line Operations Script in your startup apps.
 Follow these steps to add the script as your startup app:
 - Press <kbd>WIN+R</kbd> (WIN is short for "Windows Key")
 - Type `shell:startup` and press enter
 - In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) file (if you have AutoHotKey installed).
 In the future, there will be an easier way to add the script as your startup app.
+
 ## Future updates
 Curently, I have to study a lot for my exams, but more updates will come soon.
