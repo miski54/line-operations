@@ -15,7 +15,6 @@
 !-:: { ; Copy current line
     Send "{Home}"
     Send "+{End}"
-    Send "+{Left}"
     Send "^{c}"
     Send "{End}"
 }
@@ -23,7 +22,6 @@
 !.:: { ; Cut current line
     Send "{Home}"
     Send "+{End}"
-    Send "+{Left}"
     Send "^{x}"
 }
 
