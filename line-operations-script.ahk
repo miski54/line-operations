@@ -33,4 +33,12 @@
     Send "{Backspace}"
 }
 
+!^H:: { ; Shortcut for pressing the Home key
+    Send "{Home}"
+}
+
+!^A:: { ; Shortcut for pressing the End key
+    Send "{End}"
+}
+
 ^+!Enter::ExitApp
