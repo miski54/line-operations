@@ -12,7 +12,7 @@
     Send "{Up}"
 }
 
-!-:: { ; Copy
+!-:: { ; Copy current line
     Send "{Home}"
     Send "+{End}"
     Send "+{Left}"
@@ -20,14 +20,14 @@
     Send "{End}"
 }
 
-!.:: { ; Cut
+!.:: { ; Cut current line
     Send "{Home}"
     Send "+{End}"
     Send "+{Left}"
     Send "^{x}"
 }
 
-!,:: { ; Delete
+!,:: { ; Delete current line
     Send "{Home}"
     Send "+{End}"
     Send "{Backspace}"
