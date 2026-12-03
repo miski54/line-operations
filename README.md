@@ -16,13 +16,13 @@ To add a new blank like below the current line normaly, you would have to press 
 
 ## All key combinations
 These are all the key combinations built into the program:
-- <kbd>CTRL+Enter</kbd> to add a new blank line below the current line
-- <kbd>CTRL+Shift+Enter</kbd> to add a new blank line above the current line
-- <kbd>ALT+-</kbd> to copy current line
-- <kbd>ALT+.</kbd> to cut current line
-- <kbd>ALT+,</kbd> to delete current line
-- <kbd>CTRL+ALT+H</kbd> to go to the begining of current line (press the Home key)
-- <kbd>CTRL+ALT+A</kbd> to go to the end of current line (press the End key)
+- <kbd>Ctrl+Enter</kbd> to add a new blank line below the current line
+- <kbd>Ctrl+Shift+Enter</kbd> to add a new blank line above the current line
+- <kbd>Alt+-</kbd> to copy current line
+- <kbd>Alt+.</kbd> to cut current line
+- <kbd>Alt+,</kbd> to delete current line
+- <kbd>Ctrl+Alt+H</kbd> to go to the begining of current line (press the Home key)
+- <kbd>Ctrl+Alt+A</kbd> to go to the end of current line (press the End key)
 
 ## Change the key combinations
 Curently, there is no other way to change the combination than changing them in the [line-operations-script.ahk](line-operations-script.ahk) file and rebuilding (reconverting) the exe in AutoHotKey Dash program.
@@ -30,7 +30,7 @@ In the future, there will be a way to change the keys more esaily.
 
 ## Add the Line Operations Script in your startup apps.
 Follow these steps to add the script as your startup app:
-- Press <kbd>WIN+R</kbd> (WIN is short for "Windows Key")
+- Press <kbd>Win+R</kbd>
 - Type `shell:startup` and press enter
 - In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) file (if you have AutoHotKey installed).
 In the future, there will be an easier way to add the script as your startup app.
