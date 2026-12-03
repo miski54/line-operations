@@ -10,6 +10,8 @@ Line Operations Script is an AutoHotKey script that adds these features:
 - go to the begining of current line (for those who don't have the Home key on their keyboard)
 - go to the end of current line (for those who don't have the End key on their keyboard)
 
+![til](./showcase.gif)
+
 ## Why are these options useful?
 These options can be done without this script, but with this script you can be faster and more productive than before.
 
@@ -31,7 +33,13 @@ Curently, there is no other way to change the combination than changing them in 
 In the future, there will be a way to change the keys more esaily.
 
 ## Add the Line Operations Script in your startup apps.
-Follow these steps to add the script as your startup app:
+You can add the script in your startup apps automatically or maunally.
+
+### Automatically
+Run the [startup-app.bat](startup-app.bat) file and you are done. You can also chose to run the script immideatelly to start using the new line options. 
+
+### Manually
+To manually add the script your startup app:
 - Press <kbd>Win+R</kbd>
 - Type `shell:startup` and press enter
 - In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) file (if you have AutoHotKey installed).
