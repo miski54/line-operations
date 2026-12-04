@@ -4,7 +4,7 @@ Change the key combinations to your liking. The program will work with the new c
 ^Enter = New line under current line
 ^+Enter = New Line above current line
 #Enter = Delete the line under the current line
-^#Enter = Delete the line above the current line
+#+Enter = Delete the line above the current line
 !- = Copy current line
 !. = Cut current line
 !, = Delete current line
