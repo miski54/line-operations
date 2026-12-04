@@ -1,8 +1,10 @@
 # Line Operations Script
 
 Line Operations Script is an AutoHotKey script that adds these features:
-- Add a new blank line below the current line
+- Add a new blank line under the current line
 - Add a new blank line above the current line
+- Remove a blank line under the current line
+- Remove a blank line above the current line
 - Copy current line
 - Cut current line
 - Delete current line
@@ -21,6 +23,8 @@ To add a new blank like below the current line normaly, you would have to press 
 These are all the default key combinations built into the program:
 - <kbd>Ctrl+Enter</kbd> to add a new blank line below the current line
 - <kbd>Ctrl+Shift+Enter</kbd> to add a new blank line above the current line
+- <kbd>Win+Shift+Enter</kbd> to remove a line below the current line
+- <kbd>Ctrl+Win+Enter</kbd> to remove a line above the current line
 - <kbd>Alt+-</kbd> to copy current line
 - <kbd>Alt+.</kbd> to cut current line
 - <kbd>Alt+,</kbd> to delete current line
