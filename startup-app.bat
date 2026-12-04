@@ -1,10 +1,15 @@
 @echo off
 copy /y ".\line-operations-script.exe" "%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup" >nul || (
-    echo Failed to copy file.
+    echo Failed to copy line-operations-script.exe.
     pause
     exit /b 1
 )
-echo File moved to Startup apps succesfuly.
+copy /y ".\key-combinations.txt" "%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup" >nul || (
+    echo Failed to copy key-combinations.txt.
+    pause
+    exit /b 1
+)
+echo Files moved to Startup apps succesfuly.
 
 set /p "runOption=Want to open the line operations script? (y/n) "
 if /i "%runOption%"=="y" (
