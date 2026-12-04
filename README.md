@@ -13,11 +13,9 @@ Line Operations Script is an AutoHotKey script that adds these features:
 
 ![til](./showcase.gif)
 
-## Why are these options useful?
-These options can be done without this script, but with this script you can be faster and more productive than before.
-
-## Example of being faster and more productive
-To add a new blank like below the current line normaly, you would have to press the <kbd>End</kbd> and <kbd>Enter</kbd> keys, but with this script, you only have to press <kbd>CTRL+Enter</kbd>, which is way faster than the normal way.
+## Why are these options useful and example
+These options can be done without this script, but with this script you can be faster and more productive than before.\
+For example, to add a new blank like below the current line normaly, you would have to press the <kbd>End</kbd> and <kbd>Enter</kbd> keys, but with this script, you only have to press <kbd>CTRL+Enter</kbd>, which is way faster than the normal way.
 
 ## All default key combinations
 These are all the default key combinations built into the program:
@@ -46,6 +44,3 @@ To manually add the script your startup app:
 - Press <kbd>Win+R</kbd>
 - Type `shell:startup` and press enter
 - In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) (if you have AutoHotKey installed) and the [key-combinations.txt](key-combinations.txt) files.
-
-## Future updates
-Curently, I have to study a lot for my exams, but more updates will come soon.
