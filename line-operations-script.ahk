@@ -2,12 +2,11 @@
 ; Feel free to change the keybinds however you like in your local file.
 
 keyCombo := []
-
 Loop Read, ".\key-combinations.txt", "UTF-8" {
     if (A_Index < 4) {
         continue
     }
-    if (A_Index > 11) {
+    if (A_Index > 13) {
         break
     }
     
@@ -18,24 +17,40 @@ Loop Read, ".\key-combinations.txt", "UTF-8" {
         keyCombo.Push(comboPart)
 }
 
-if (keyCombo.Length >= 8) {
+
+if (keyCombo.Length >= 10) {
     Hotkey(keyCombo[1], newLineDown)
     Hotkey(keyCombo[2], newLineUp)
-    Hotkey(keyCombo[3], copyLine)
-    Hotkey(keyCombo[4], cutLine)
-    Hotkey(keyCombo[5], deleteLine)
-    Hotkey(keyCombo[6], homeKey)
-    Hotkey(keyCombo[7], endKey)
-    Hotkey(keyCombo[8], exitKey)
+    Hotkey(keyCombo[3], deleteLineDown)
+    Hotkey(keyCombo[4], deleteLineUp)
+    
+    Hotkey(keyCombo[5], copyLine)
+    Hotkey(keyCombo[6], cutLine)
+    Hotkey(keyCombo[7], deleteLine)
+
+    Hotkey(keyCombo[8], homeKey)
+    Hotkey(keyCombo[9], endKey)
+
+    Hotkey(keyCombo[10], exitKey)
 }
 
-newLineDown(*) { ; Adds a new blank line below the current line
+
+newLineDown(*) { ; Adds a new blank line under the current line
     Send "{End}{Enter}"
 }
 
 newLineUp(*) { ; Adds a new blank line above the current line
     Send "{Home}{Enter}{Up}"
 }
+
+deleteLineDown(*) { ; Delete the line under the current line
+    Send "{Down}{Home}+{End}{Backspace}{Backspace}"
+}
+
+deleteLineUp(*) { ; Delete the line above the current line
+    Send "{Up}{Home}+{End}{Backspace}{Backspace}"
+}
+
 
 copyLine(*) { ; Copy current line
     Send "{Home}+{End}^c{End}"
@@ -49,6 +64,7 @@ deleteLine(*) { ; Delete current line
     Send "{Home}+{End}{Backspace}"
 }
 
+
 homeKey(*) { ; Press Home key
     Send "{Home}"
 }
@@ -56,6 +72,7 @@ homeKey(*) { ; Press Home key
 endKey(*) { ; Press End key
     Send "{End}"
 }
+
 
 exitKey(*) { ; Exit app
     ExitApp

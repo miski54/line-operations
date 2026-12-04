@@ -3,11 +3,13 @@ Change the key combinations to your liking. The program will work with the new c
 --- Current key combinations ---
 ^Enter = New line under current line
 ^+Enter = New Line above current line
+#Enter = Delete the line under the current line
+^#Enter = Delete the line above the current line
 !- = Copy current line
 !. = Cut current line
 !, = Delete current line
-!^h = Shortcut for Home key
-!^a = Shortcut for End key
+!^a = Shortcut for Home key
+!^s = Shortcut for End key
 ^+!Enter = Exit app
 
 --- Underneath this line, you don't have to change anything. ---
