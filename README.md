@@ -1,6 +1,5 @@
 # Line Operations Script
 
-## About
 Line Operations Script is an AutoHotKey script that adds these features:
 - Add a new blank line below the current line
 - Add a new blank line above the current line
@@ -18,8 +17,8 @@ These options can be done without this script, but with this script you can be f
 ## Example of being faster and more productive
 To add a new blank like below the current line normaly, you would have to press the <kbd>End</kbd> and <kbd>Enter</kbd> keys, but with this script, you only have to press <kbd>CTRL+Enter</kbd>, which is way faster than the normal way.
 
-## All key combinations
-These are all the key combinations built into the program:
+## All default key combinations
+These are all the default key combinations built into the program:
 - <kbd>Ctrl+Enter</kbd> to add a new blank line below the current line
 - <kbd>Ctrl+Shift+Enter</kbd> to add a new blank line above the current line
 - <kbd>Alt+-</kbd> to copy current line
@@ -27,10 +26,10 @@ These are all the key combinations built into the program:
 - <kbd>Alt+,</kbd> to delete current line
 - <kbd>Ctrl+Alt+H</kbd> to go to the begining of current line (press the Home key)
 - <kbd>Ctrl+Alt+A</kbd> to go to the end of current line (press the End key)
+- <kbd>Ctrl+Shift+Alt+Enter</kbd> Exit the script
 
 ## Change the key combinations
-Curently, there is no other way to change the combination than changing them in the [line-operations-script.ahk](line-operations-script.ahk) file and rebuilding (reconverting) the exe in AutoHotKey Dash program.
-In the future, there will be a way to change the keys more esaily.
+Open the [key-combinations.txt](key-combinations.txt) file and change them to your liking. If you do not know how certain keys are represented in AutoHotkey, you can look them up on this [website](https://www.autohotkey.com/docs/v1/KeyList.htm).
 
 ## Add the Line Operations Script in your startup apps.
 You can add the script in your startup apps automatically or maunally.
@@ -42,7 +41,7 @@ Run the [startup-app.bat](startup-app.bat) file and you are done. You can also c
 To manually add the script your startup app:
 - Press <kbd>Win+R</kbd>
 - Type `shell:startup` and press enter
-- In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) file (if you have AutoHotKey installed).
+- In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) (if you have AutoHotKey installed) and the [key-combinations.txt](key-combinations.txt) files.
 
 ## Future updates
 Curently, I have to study a lot for my exams, but more updates will come soon.
