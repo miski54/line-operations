@@ -23,6 +23,11 @@ The plus sign (+) = {+}
 --- Default key combinations (Nothing will happen when changed) ---
 ^Enter = New line under current line
 ^+Enter = New Line above current line
+#Enter = Delete the line under the current line
+#+Enter = Delete the line above the current line
 !- = Copy current line
 !. = Cut current line
 !, = Delete current line
+!^a = Shortcut for Home key
+!^s = Shortcut for End key
+^+!Enter = Exit app
