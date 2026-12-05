@@ -31,7 +31,7 @@ These are all the default key combinations built into the program:
 - <kbd>Ctrl+Shift+Alt+Enter</kbd> Exit the script
 
 ## Change the key combinations
-Open the [key-combinations.txt](key-combinations.txt) file and change them to your liking. If you do not know how certain keys are represented in AutoHotkey, you can look them up on this [website](https://www.autohotkey.com/docs/v1/KeyList.htm).
+Open the [key-combinations.txt](key-combinations.txt) file and change them to your liking. If you don't know how certain keys are represented in AutoHotkey, you can look them up on this [website](https://www.autohotkey.com/docs/v1/KeyList.htm).
 
 ## Setup
 You can setup the script on your device automatically or maunally.
