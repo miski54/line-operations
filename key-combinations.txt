@@ -12,13 +12,13 @@ Change the key combinations to your liking. The program will work with the new c
 !^s = Shortcut for End key
 ^+!Enter = Exit app
 
---- Underneath this line, you don't have to change anything. ---
+--- Underneath this line, you don't have to change anything ---
 --- Modifier keys in AutoHotKey ---
 Shift = +
 Ctrl = ^
 Alt = !
 Win (Windows key) = #
-The plus sign (+) = {+}
+--- If you don't know how certain keys are represented in AutoHotkey, you can look them up on https://www.autohotkey.com/docs/v1/KeyList.htm ---
 
 --- Default key combinations (Nothing will happen when changed) ---
 ^Enter = New line under current line
