@@ -26,8 +26,8 @@ These are all the default key combinations built into the program:
 - <kbd>Alt+-</kbd> to copy current line
 - <kbd>Alt+.</kbd> to cut current line
 - <kbd>Alt+,</kbd> to delete current line
-- <kbd>Ctrl+Alt+H</kbd> to go to the begining of current line (press the Home key)
-- <kbd>Ctrl+Alt+A</kbd> to go to the end of current line (press the End key)
+- <kbd>Ctrl+Alt+A</kbd> to go to the begining of current line (press the Home key)
+- <kbd>Ctrl+Alt+S</kbd> to go to the end of current line (press the End key)
 - <kbd>Ctrl+Shift+Alt+Enter</kbd> Exit the script
 
 ## Change the key combinations
