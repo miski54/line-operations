@@ -40,7 +40,7 @@ You can setup the script on your device automatically or maunally.
 Run the [setup.bat](setup.bat) file and you are done. You can also chose to run the script immideatelly to start using the new line options. 
 
 ### Manually
-To manually setup the script on your devic:
+To manually setup the script on your device:
 - Press <kbd>Win+R</kbd>
 - Type `shell:startup` and press enter
 - In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) (if you have AutoHotKey installed)
