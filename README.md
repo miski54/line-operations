@@ -17,6 +17,21 @@ Line Operations Script is an AutoHotKey script that adds these features:
 These options can be done without this script, but with this script you can be faster and more productive than before.\
 For example, to add a new blank like below the current line normaly, you would have to press the <kbd>End</kbd> and <kbd>Enter</kbd> keys, but with this script, you only have to press <kbd>CTRL+Enter</kbd>, which is way faster than the normal way.
 
+## Setup
+You can setup the script on your device automatically or maunally.
+
+### Automatically
+Run the [setup.bat](setup.bat) file and you are done. You can also chose to run the script immideatelly to start using the new line options. 
+
+### Manually
+To manually setup the script on your device:
+- Press <kbd>Win+R</kbd>
+- Type `shell:startup` and press enter
+- In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) (if you have AutoHotKey installed)
+- In your file explorer, navigate to %appdata%
+- Make a new folder and name it `line-operations-script`
+- Put the [key-combinations.txt](key-combinations.txt) file in the newly created folder
+
 ## All default key combinations
 These are all the default key combinations built into the program:
 - <kbd>Ctrl+Enter</kbd> to add a new blank line below the current line
@@ -32,18 +47,3 @@ These are all the default key combinations built into the program:
 
 ## Change the key combinations
 Open the [key-combinations.txt](key-combinations.txt) file and change them to your liking. If you don't know how certain keys are represented in AutoHotkey, you can look them up on this [website](https://www.autohotkey.com/docs/v1/KeyList.htm).
-
-## Setup
-You can setup the script on your device automatically or maunally.
-
-### Automatically
-Run the [setup.bat](setup.bat) file and you are done. You can also chose to run the script immideatelly to start using the new line options. 
-
-### Manually
-To manually setup the script on your device:
-- Press <kbd>Win+R</kbd>
-- Type `shell:startup` and press enter
-- In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) (if you have AutoHotKey installed)
-- In your file explorer, navigate to %appdata%
-- Make a new folder and name it `line-operations-script`
-- Put the [key-combinations.txt](key-combinations.txt) file in the newly created folder
