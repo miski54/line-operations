@@ -1,8 +1,15 @@
 ; The comments in this file are for those who are interested in how this program works.
 ; Feel free to change the keybinds however you like in your local file.
 
+keyComboFile := A_AppData "\line-operations-script\key-combinations.txt"
+if !FileExist(keyComboFile) {
+    MsgBox("Couldn't find key-combinations.txt in " A_AppData "\line-operations-script\... To fix this, check the README.md file on https://github.com/miski54/line-operations in the Setup section")
+    ExitApp()
+}
+
+
 keyCombo := []
-Loop Read, ".\key-combinations.txt", "UTF-8" {
+Loop Read, keyComboFile, "UTF-8" {
     if (A_Index < 4) {
         continue
     }
@@ -44,13 +51,12 @@ newLineUp(*) { ; Adds a new blank line above the current line
 }
 
 deleteLineDown(*) { ; Delete the line under the current line
-    Send "{Down}{Home}+{End}{Backspace}{Backspace}"
+    Send "{Down}{Home}+{End}{Backspace}"
 }
 
 deleteLineUp(*) { ; Delete the line above the current line
-    Send "{Up}{Home}+{End}{Backspace}{Backspace}"
+    Send "{Up}{Home}+{End}{Backspace}"
 }
-
 
 copyLine(*) { ; Copy current line
     Send "{Home}+{End}^c{End}"
